@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PPDB 2025 | SMKN 8 JEMBER</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #f7f9fc;
+      color: #333;
+      scroll-behavior: smooth;
+    }
+
+    /* 🔹 NAVBAR */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: #007f;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      z-index: 1000;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    nav .logo {
+      font-size: 1.2rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s, border-bottom 0.3s;
+      padding-bottom: 3px;
+    }
+
+    nav ul li a.active {
+      color: #ffd633;
+      border-bottom: 2px solid #ffd633;
+    }
+
+    nav ul li a:hover {
+      color: #ffd633;
+    }
+
+    /* 🔹 RESPONSIVE NAV */
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px 20px;
+      }
+
+      nav ul {
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 5px;
+      }
+    }
+
+    /* 🔹 HEADER */
+    header {
+      background: linear-gradient(120deg,  #f0f0f0 , #007f);
+      color: white;
+      text-align: center;
+      padding: 120px 20px 80px;
+      margin-top: 60px; /* Jarak di bawah navbar */
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+    }
+
+    .cta {
+      background: #ffd633;
+      color: #004aad;
+      padding: 12px 25px;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-block;
+      margin-top: 20px;
+      transition: background 0.3s;
+    }
+
+    .cta:hover {
+      background: #ffc107;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 1.8rem;
+      color: #004aad;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: #e3f2fd;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      text-align: center;
+    }
+
+    footer {
+      background: #004aad;
+      color:  #f0f0f0;
+      text-align: center;
+      padding: 30px 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 🔹 NAVBAR -->
+  <nav>
+    <div class="logo">SMKN 8 JEMBER</div>
+    <ul>
+      <li><a href="#tentang" class="active">Tentang</a></li>
+      <li><a href="#program">Program Keahlian</a></li>
+      <li><a href="#persyaratan">Persyaratan</a></li>
+      <li><a href="#daftar">Daftar</a></li>
+    </ul>
+  </nav>
+
+  <!-- 🔹 HEADER -->
+  <header>
+    <h1>Penerimaan Peserta Didik Baru (PPDB) 2025</h1>
+    <p>SMKN 8 JEMBER - Membangun Generasi Cerdas & Berkarakter</p>
+    <a href="#daftar" class="cta">Daftar Sekarang</a>
+  </header>
+
+  <!-- 🔹 TENTANG SEKOLAH -->
+  <section id="tentang">
+    <h2 class="section-title">Mengapa Memilih Sekolah Kami?</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Fasilitas Lengkap</h3>
+        <p>Ruang kelas nyaman, labkomputer modern, perpustakaan digital, dan area olahraga yang luas.</p>
+      </div>
+      <div class="card">
+        <h3>Guru Profesional</h3>
+        <p>Tenaga pengajar berpengalaman dan berdedikasi tinggi dalam mendidik generasi muda.</p>
+      </div>
+      <div class="card">
+        <h3>Program Unggulan</h3>
+        <p>Beragam kegiatan ekstrakurikuler dan program pengembangan karakter siswa.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔹 PROGRAM KEAHLIAN -->
+  <section id="program">
+    <h2 class="section-title">Program Keahlian</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Rekayasa Perangkat Lunak (RPL)</h3>
+        <p>Mempelajari pengembangan software, desain aplikasi, dan pemrograman berbasis web & mobile.</p>
+      </div>
+      <div class="card">
+        <h3>Teknik Komputer dan Jaringan (TKJ)</h3>
+        <p>Fokus pada jaringan komputer, perakitan PC, serta manajemen server dan keamanan data.</p>
+      </div>
+      <div class="card">
+        <h3>Teknik Kendaraan Ringan (TKR)</h3>
+        <p>Mempelajari perawatan, perbaikan, dan sistem kendaraan roda empat modern.</p>
+      </div>
+      <div class="card">
+        <h3>Teknik Sepeda Motor (TSM)</h3>
+        <p>Menekankan pada keterampilan servis dan teknologi sepeda motor terkini.</p>
+      </div>
+      <div class="card">
+        <h3>Agribisnis Perbenihan Tanaman (APT)</h3>
+        <p>Fokus pada produksi benih unggul dan teknik budidaya tanaman berkelanjutan.</p>
+      </div>
+      <div class="card">
+        <h3>Agribisnis Tanaman Pangan dan Hortikultura (ATPH)</h3>
+        <p>Mempelajari pengelolaan usaha tani dan produksi komoditas pangan dan hortikultura.</p>
+      </div>
+      <div class="card">
+        <h3>Agribisnis Ternak</h3>
+        <p>Pelatihan di bidang peternakan modern, pengolahan hasil ternak, dan manajemen agribisnis.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔹 PERSYARATAN -->
+  <section id="persyaratan">
+    <h2 class="section-title">Persyaratan Pendaftaran</h2>
+    <ul style="max-width: 700px; margin: auto; line-height: 1.8;">
+      <li>Fotokopi Akta Kelahiran & Kartu Keluarga</li>
+      <li>Pas Foto Berwarna (3x4) sebanyak 3 lembar</li>
+      <li>Rapor semester terakhir</li>
+      <li>Surat Keterangan dari sekolah asal</li>
+    </ul>
+  </section>
+
+  <!-- 🔹 FORM PENDAFTARAN -->
+  <section id="daftar">
+    <h2 class="section-title">Formulir Pendaftaran Online</h2>
+    <form action="#" method="post" style="max-width:600px; margin:auto; text-align:left;">
+      <label>Nama Lengkap</label><br>
+      <input type="text" name="nama" required style="width:100%;padding:10px;margin:8px 0;"><br>
+      <label>Email</label><br>
+      <input type="email" name="email" required style="width:100%;padding:10px;margin:8px 0;"><br>
+      <label>No. HP</label><br>
+      <input type="text" name="nohp" required style="width:100%;padding:10px;margin:8px 0;"><br>
+      <label>Asal Sekolah</label><br>
+      <input type="text" name="asal" required style="width:100%;padding:10px;margin:8px 0;"><br>
+      <button type="submit" class="cta" style="border:none;cursor:pointer;">Kirim Pendaftaran</button>
+    </form>
+  </section>
+
+  <!-- 🔹 FOOTER -->
+  <footer>
+    <p>© 2025 SMKN 8 JEMBER | Alamat: Jl. Pelita No. 123, Jember</p>
+    <p>Hubungi kami: 0812-3456-7890 | info@smkn8jember.sch.id</p>
+    <p>Angota kelompok:keysa,latif,novita</p>
+  </footer>
+
+  <!-- 🔹 SCRIPT UNTUK HIGHLIGHT MENU AKTIF -->
+  <script>
+    const sections = document.querySelectorAll("section");
+    const navLinks = document.querySelectorAll("nav ul li a");
+
+    window.addEventListener("scroll", () => {
+      let current = "";
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 70;
+        const sectionHeight = section.clientHeight;
+        if (pageYOffset >= sectionTop && pageYOffset < sectionTop + sectionHeight) {
+          current = section.getAttribute("id");
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove("active");
+        if (link.getAttribute("href") === "#" + current) {
+          link.classList.add("active");
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
